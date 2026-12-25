@@ -16,4 +16,4 @@ The library and the fonts are credited in the file [THIRD-PARTY.md](THIRD-PARTY.
 
 The source code is under the Apache License 2.0 (see [LICENSE](LICENSE)). Design, imagery and text are under CC BY-NC-ND 4.0 (see [LICENSE-ARTWORK](LICENSE-ARTWORK)). The scope of each is set out in [NOTICE](NOTICE), which also covers third-party material.
 
-By Sinaida Krivchenko, [sinaida.eu](https://sinaida.eu).
+By Sinaida Krivchenko, [sinaida.eu](https://sinaida.eu/) · [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/).
