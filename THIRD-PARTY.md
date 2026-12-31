@@ -8,7 +8,7 @@ VOPROSY K SEBE uses the work below. Each item stays under its own licence, which
 | --- | --- | --- | --- |
 | three.js | r128 | MIT | https://github.com/mrdoob/three.js |
 
-three.js is served from this repository as `vendor/three.min.js`.
+three.js is served from this repository as `vendor/three.min.js`. Licence text: `vendor/LICENSE-three.txt`.
 
 ## Fonts
 
